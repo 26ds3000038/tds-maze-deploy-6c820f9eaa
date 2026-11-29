@@ -2,5 +2,7 @@
   "code": "tds-6c820f9eaa",
   "orders": 14,
   "revenue": 4302,
-  "top_item": "dosa"
+  "top_item": "dosa",
+  "version": 2,
+  "currency": "INR"
 }
